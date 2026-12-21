@@ -1,0 +1,10 @@
+// 원본 템플릿의 참고용 설정. 현재 자기소개 페이지를 게시할 때는 사용하지 않는다.
+// 크론(triggers)은 쓰지 않는다: 보존 기한 같은 일은 읽고 쓸 때 처리한다.
+{
+  "name": "baze-template",
+  "main": "index.ts",
+  "compatibility_date": "2025-10-01",
+  "assets": { "directory": "../dist", "binding": "ASSETS", "not_found_handling": "single-page-application", "run_worker_first": ["/api/*"] },
+  "d1_databases": [{ "binding": "DB", "database_name": "app", "database_id": "local" }],
+  "vars": {}
+}

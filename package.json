@@ -3,9 +3,9 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "node scripts/dev.mjs",
-    "build": "tsc -b && vite build",
-    "db:init": "node scripts/db-init.mjs",
+    "dev": "vite --strictPort",
+    "build": "vite build",
+    "test:comments": "node --test test/comments.test.mjs",
     "check": "node ../_tools/check.mjs ."
   },
   "dependencies": {

@@ -1,4 +1,4 @@
--- 배포 때 BAZE 가 이 파일을 D1 에 적용한다. 바꿀 때는 기존 표를 지우지 말고 더하기만 한다.
+-- 원본 템플릿의 참고용 스키마. 현재 자기소개 페이지를 게시할 때는 사용하지 않는다.
 CREATE TABLE IF NOT EXISTS rate_limit (
   key TEXT PRIMARY KEY,
   count INTEGER NOT NULL,

@@ -4,7 +4,7 @@ import { defineSettings } from "./lib/settings";
 import { defineStatuses } from "./lib/status";
 
 export const content = {
-  title: "BAZE 템플릿",
+  title: "나의 힐링 라이프",
   owner: {
     title: "가게 관리",
     members: ["정은재", "한도윤"],

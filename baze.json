@@ -1,1 +1,1 @@
-{ "data": { "tables": [] }, "secrets": ["ADMIN_TOKEN"] }
+{ "data": { "tables": [] }, "secrets": ["GAS_WEB_APP_URL", "GAS_SHARED_TOKEN"] }
